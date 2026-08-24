@@ -1,1 +1,3 @@
 Tentativa ainda em andamento...
+
+Estou tendo dificuldade para entender como o código identifica quem fica em one_gene, two_gene e zero_gene, no momento focando em entender isso
